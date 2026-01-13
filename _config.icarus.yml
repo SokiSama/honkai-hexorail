@@ -131,13 +131,14 @@ search:
     json: /content.json
 # Comment plugin configurations
 # https://ppoffice.github.io/hexo-theme-icarus/categories/Plugins/Comment/
-comment:
-    # Name of the comment plugin
-    type: giscus
-    repo: SokiSama/Giscus-Bundle    
-    repoId: R_kgDOQDlaHw
-    categoryId: DIC_kwDOQDlaH84CwtvM
-    lang: zh-CN
+# comment:
+#     # Name of the comment plugin
+#     type: ''
+#     # type: giscus
+#     # repo: SokiSama/Giscus-Bundle    
+#     # repoId: R_kgDOQDlaHw
+#     # categoryId: DIC_kwDOQDlaH84CwtvM
+#     # lang: zh-CN
     # type: utterances
     # repo: imaegoo/imaegoo.github.io
     # issue_term: pathname

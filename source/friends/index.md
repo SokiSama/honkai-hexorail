@@ -2,9 +2,7 @@
 title: 友情链接
 date: 2025-10-16 10:45:22
 ---
-  如果想要添加友链，在下方留言给我（需要登陆 GitHub ），并已将我的主页加入友链，我看到后会尽快添加你的友链。
-  只需要提供头像和链接还有简介给我。
-  目前本页面暗色模式留言板有些bug，待开发维修 或者我找一个适配的
+  本页面为测试页面，如果需要添加友情链接，请前往砂糖小站
 
 
 <!DOCTYPE html>
@@ -118,24 +116,7 @@ date: 2025-10-16 10:45:22
         <div class="info">彼女の愛は、甘くて痛い</div>
       </div>
     </div>
-    <div class="link-item">
-      <img class="ava" src="https://cynosura.one/img/profile-avatar.webp" />
-      <div class="link-content">
-        <div class="link-info">
-          <a href="https://cynosura.one/" target="_blank">熊熊</a>
-        </div>
-        <div class="info">好耶，是熊熊</div>
-      </div>
-    </div>
-    <div class="link-item">
-      <img class="ava" src="https://gravatar.loli.net/avatar/1741ba4d7382ef4f8a556fdf3d88a4cf?s=300" />
-      <div class="link-content">
-        <div class="link-info">
-          <a href="https://blog.nanoka.moe/links" target="_blank">三月七</a>
-        </div>
-        <div class="info">喵！这里是三月七</div>
-      </div>
-    </div>
+
   </div>
 
 </body>
